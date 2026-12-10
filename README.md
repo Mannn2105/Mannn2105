@@ -1,87 +1,80 @@
-# Hi, I'm Mann Shah
+# Mann Shah
 
-**Final-year Computer Engineering Student | Python | SQL | Data Analytics | Software Engineering**
+**Computer Engineering Student | Python Developer | AI Engineering | SQL & Data Analytics**
 
-I'm a final-year Computer Engineering student at Ahmedabad Institute of Technology (AIT), Gujarat. I enjoy building practical applications and exploring how software, data, and AI can solve real-world problems.
+I'm a final-year Computer Engineering student at Ahmedabad Institute of Technology (AIT), Gujarat. I build practical applications with Python, work with databases and APIs, and explore AI-powered software systems.
 
-I'm strengthening my skills in Python, SQL, data analytics, and AI-powered applications, and I'm open to internship and entry-level opportunities.
+My current focus is on **Python development and AI engineering**, while continuing to strengthen my SQL and data analytics skills. I'm interested in internship and entry-level opportunities where I can contribute to real projects, learn from experienced engineers, and improve through hands-on work.
 
-## Skills and tools
+## Technical skills
 
-| Category | Skills and tools |
+| Area | Technologies and concepts |
 |---|---|
 | Programming | Python, SQL |
-| Data and analytics | Data analysis, Excel, Power BI |
-| AI and machine learning | Generative AI, RAG, machine learning fundamentals |
-| Frameworks | FastAPI, Flask, Streamlit |
+| Backend development | FastAPI, Flask, REST APIs |
+| AI and retrieval | LLM applications, Retrieval-Augmented Generation (RAG), hybrid search |
+| Data and analytics | Pandas, data analysis, Excel, Power BI fundamentals |
 | Databases | SQLite, MongoDB, Qdrant |
 | Tools | Git, GitHub, VS Code |
+
+I focus on technologies I have used in projects and continue to build depth through practice.
 
 ## Featured projects
 
 ### 1. Advanced RAG Pipeline
+A document question-answering application that combines dense vector retrieval and BM25 keyword search. It includes query expansion, reciprocal rank fusion, reranking, context compression, answer review, and source attribution.
 
-A document question-answering application that combines vector and keyword retrieval with query expansion, reranking, context compression, and answer generation.
+**Stack:** Python, FastAPI, LlamaIndex, Qdrant, BM25, Cohere, Groq, OpenRouter
 
-**Technologies:** Python, FastAPI, LlamaIndex, Qdrant, BM25, Cohere
+[View source code](https://github.com/Mannn2105/Advanced-Rag-Pipeline-) · [Hosted API status](https://rag-api-live-production.up.railway.app/api/status)
 
-[Source code](https://github.com/Mannn2105/Advanced-Rag-Pipeline-/tree/improvement/provenance-and-quality-review) | [Live API status](https://rag-api-live-production.up.railway.app/api/status)
-
-The hosted API and 29-chunk demo index are online. The chat interface is access-controlled; full query testing still requires valid provider credentials.
+The hosted service includes a demo document index. The chat interface is access-controlled, and full query functionality depends on configured model-provider credentials.
 
 ### 2. Natural Language to SQL Assistant
+A Streamlit application that converts plain-English questions into SQLite queries. It validates generated SQL, uses read-only database access, applies query restrictions, and displays results with a plain-English explanation.
 
-A Streamlit application that translates plain-English questions into SQLite queries, validates generated SQL, executes it through read-only database access, and presents the results.
+**Stack:** Python, SQL, SQLite, Streamlit, Pandas, Anthropic API, Pytest
 
-**Technologies:** Python, SQL, SQLite, Streamlit, Pandas, Anthropic API
+[View source code](https://github.com/Mannn2105/natural-language-to-sql-assistant)
 
-[Source code](https://github.com/Mannn2105/natural-language-to-sql-assistant)
+### 3. TradeVerify — Verified Local Services Platform
+A full-stack marketplace concept where customers can discover service providers whose credentials have been reviewed. It includes role-aware accounts, provider verification, service listings, availability, and booking workflows.
 
-### 3. HomeEats
+**Stack:** Next.js, TypeScript, MongoDB, Mongoose, Zod
 
-A full-stack homestyle food ordering application with a menu, session-based cart, checkout, Razorpay Test Mode integration, Cash on Delivery, and printable receipts.
+[View source code](https://github.com/Mannn2105/tradeverify) · [View live landing page](https://tradeverify-lemon.vercel.app/)
 
-**Technologies:** Python, Flask, SQLite, Jinja, HTML, CSS
+The public landing page is deployed. Database-backed marketplace workflows require the production MongoDB configuration.
 
-[Source code](https://github.com/Mannn2105/Home--eats) | [Live demo](https://homeeats-web-production.up.railway.app/)
+### 4. HomeEats — Homestyle Food Ordering
+A Flask-based food ordering application with menu browsing, a session-based cart, checkout, Cash on Delivery, and Razorpay Test Mode payment verification. It also includes token-protected receipts and automated tests.
 
-The repository includes checkout and receipt UI preview illustrations. The online payment flow is configured for Razorpay Test Mode only.
+**Stack:** Python, Flask, SQLite, Jinja, HTML, CSS, Razorpay Test Mode
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mannn2105/Home--eats/main/docs/ui-preview-checkout.svg" alt="HomeEats checkout UI preview" width="48%">
-  <img src="https://raw.githubusercontent.com/Mannn2105/Home--eats/main/docs/ui-preview-receipt.svg" alt="HomeEats receipt UI preview" width="48%">
-</p>
+[View source code](https://github.com/Mannn2105/Home--eats) · [Try the live demo](https://homeeats-web-production.up.railway.app/)
 
-### 4. TradeVerify — Verified Local Services
-
-A local-services marketplace project with role-aware accounts, provider verification workflows, service listings, availability, and booking features.
-
-**Technologies:** Next.js, TypeScript, MongoDB, Mongoose, Zod
-
-[Source code](https://github.com/Mannn2105/tradeverify) | [Live landing page](https://tradeverify-lemon.vercel.app/)
-
-The public landing page is online. Database-backed registry and booking features depend on the MongoDB connection being configured.
+Online payments are configured for test transactions only.
 
 ## Highlights
 
-- Reached the Top 20 finalist stage in my college-level Smart India Hackathon competition as part of a team.
+- Part of a team that reached the Top 20 finalist stage in the Smart India Hackathon at college level.
 - Completed a Full Stack Development internship experience.
-- Interested in building reliable software and data-driven solutions.
+- Built projects across AI applications, backend development, databases, and full-stack web development.
 
-## Currently learning
+## Currently improving
 
 - Python programming and problem solving
-- SQL, joins, aggregations, and database concepts
-- Data analytics and visualization
-- Machine learning fundamentals
-- Software development and testing practices
+- SQL queries, joins, aggregations, and database design
+- Backend development, API design, and testing
+- RAG systems and practical LLM application development
+- Data analysis and visualization
 
-## Connect
+## Let's connect
 
-I'm open to internships, collaborations, and entry-level opportunities in Data Analytics, Python Development, and Software Engineering.
+I'm open to **Python Developer, AI Engineering, Software Development, and Data Analytics internships** and suitable entry-level opportunities.
 
-[GitHub profile](https://github.com/Mannn2105)
+- GitHub: [@Mannn2105](https://github.com/Mannn2105)
 
 ---
 
-Learning consistently, building practical projects, and improving one step at a time.
+I believe in learning by building, documenting what I learn, and improving projects through testing and iteration.
